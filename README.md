@@ -25,7 +25,7 @@ Contact
 . GitHub: ...................... @chityalasriram7522
    <br>
 Projects & Focus 
-. Highlights: .........Gita AI,Claimly,CareConnect AI
+. Highlights: ...........Gita AI,Movexa,StudentOS AI
 . Interests: ..................AI Enginering, Web AI
 
 <br> 
